@@ -179,6 +179,21 @@ dependencies:
 4. Push to the branch (`git push origin feature/amazing-feature`)
 5. Open a Pull Request
 
+## 🙏 Acknowledgments
+
+This project wouldn't exist without these amazing resources:
+
+### Inspiration & Patterns
+- **[LGWebStarterKit](https://github.com/LiquidGalaxyLAB/LGWebStarterKit)** by Victor Sanchez-Belmar - The original web starter kit with the 6-stage agentic mentor system that inspired this Flutter version
+- **[SatNOGS-Visualization-Tool](https://github.com/LiquidGalaxyLAB/SatNOGS-Visualization-Tool)** (11⭐) - Service architecture and KML entity patterns
+- **[lg_controller](https://github.com/LiquidGalaxyLAB/lg_controller)** (5⭐) - BLoC patterns and UI components
+- **[LG-Gemma-AI-Touristic-info-tool](https://github.com/LiquidGalaxyLAB/LG-Gemma-AI-Touristic-info-tool)** (5⭐) - AI integration patterns
+- **[LG-Space-Visualizations](https://github.com/LiquidGalaxyLAB/LG-Space-Visualizations)** (6⭐) - Tour and animation patterns
+
+### Community
+- [Liquid Galaxy Project](https://www.liquidgalaxy.eu/) - For building an incredible platform
+- Google Summer of Code contributors who created the original Flutter apps
+
 ## 📄 License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
@@ -186,3 +201,5 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ---
 
 **Built with ❤️ for the Liquid Galaxy community**
+
+*Inspired by LGWebStarterKit • Patterns from SatNOGS & lg_controller*
