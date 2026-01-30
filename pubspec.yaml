@@ -1,0 +1,41 @@
+name: lg_flutter_starter_kit
+description: A starter kit for building Liquid Galaxy Flutter applications with AI-powered mentorship.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  ssh2: ^2.3.0
+  shared_preferences: ^2.2.2
+  get_it: ^7.6.4
+  provider: ^6.1.1
+  google_maps_flutter: ^2.5.0
+  http: ^1.1.0
+  path_provider: ^2.1.1
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+
+# Liquid Galaxy Flutter Starter Kit
+# 
+# This template provides:
+# - Pre-built SSH/LG/File services
+# - Complete KML entity library
+# - Settings page with connection config
+# - Connection status indicator
+# - Sample flyTo demonstration
+# - 6-stage agentic mentor system
+#
+# Get started: Read README.md and .agent/skills/lg-init/SKILL.md
