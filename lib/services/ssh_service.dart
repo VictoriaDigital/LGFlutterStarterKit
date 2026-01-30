@@ -64,7 +64,8 @@ class SSHService {
   /// Connects to the LG master.
   Future<String> connect() async {
     if (_client == null) return 'no_client';
-    return await _client!.connect();
+    final result = await _client!.connect();
+    return result ?? 'connection_failed';
   }
 
   /// Disconnects from the LG master.
@@ -103,7 +104,7 @@ class SSHService {
 
     try {
       await connect();
-      String result = await _client!.connectSFTP();
+      final result = await _client!.connectSFTP();
 
       if (result == 'sftp_connected') {
         await _client!.sftpUpload(

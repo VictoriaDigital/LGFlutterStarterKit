@@ -9,7 +9,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  ssh2: ^2.3.0
+  ssh2: ^2.2.3
   shared_preferences: ^2.2.2
   get_it: ^7.6.4
   provider: ^6.1.1
